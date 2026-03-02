@@ -1,0 +1,15 @@
+*~
+__pycache__
+
+# Virtual Environments
+bev/
+
+# Checkpoints
+checkpoints/
+*.tar.gz
+
+# Logs
+logs*/
+
+# Datasets
+nuscenes*/
